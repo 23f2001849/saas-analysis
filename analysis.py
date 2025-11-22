@@ -30,4 +30,7 @@ def main():
     print(f"Chart saved. Average Growth: {current_avg}")
 
 if __name__ == "__main__":
+
     main()
+
+# Data Analysis Update
